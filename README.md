@@ -27,6 +27,7 @@ data
 ```
 ## Generate Foundation Prior from the pre-trained foundation models
 Step1: download models and the corresponding weights:[Sundial](https://huggingface.co/thuml/sundial-base-128m) & [Timer](https://huggingface.co/thuml/timer-base-84m)
+
 Step2: run generate_sundial_cache.py and generate_Timer_cache.py
 
 you can also download our generated data from [URL]()
