@@ -30,7 +30,7 @@ Step1: download models and the corresponding weights:[Sundial](https://huggingfa
 
 Step2: run generate_sundial_cache.py and generate_Timer_cache.py
 
-you can also download our generated data from [URL]()
+you can also download our generated data from [URL](https://drive.google.com/file/d/1wBdjrli2d_MmJIlSHFsXnLkf53n9_MR6/view?usp=drive_link)
 
 ## Training
 
