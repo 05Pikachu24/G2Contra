@@ -1,0 +1,114 @@
+export CUDA_VISIBLE_DEVICES=0
+
+model_name=G2Contra
+
+python -u run_rag.py \
+  --is_training 1 \
+  --root_path ./data/ \
+  --data_path ETTh2.csv \
+  --model_id ETTh2_96_96 \
+  --model $model_name \
+  --data ETTh2 \
+  --features M \
+  --seq_len 96 \
+  --pred_len 96 \
+  --enc_in 7 \
+  --dec_in 7 \
+  --c_out 7 \
+  --des 'Exp' \
+  --batch_size 64 \
+  --learning_rate 0.001 \
+  --d_model 192 \
+  --sundial_pred_len 96 \
+  --Beta 0.4 \
+  --fusion_layer_num 1 \
+  --adj_channel 6 \
+  --dropout 0.3 \
+  --inner_dropout 0.3 \
+  --top_k 1 \
+  --nodedim 16 \
+  --itr 1
+
+python -u run_rag.py \
+  --is_training 1 \
+  --root_path ./data/ \
+  --data_path ETTh2.csv \
+  --model_id ETTh2_96_192 \
+  --model $model_name \
+  --data ETTh2 \
+  --features M \
+  --seq_len 96 \
+  --pred_len 192 \
+  --e_layers 2 \
+  --enc_in 7 \
+  --dec_in 7 \
+  --c_out 7 \
+  --des 'Exp' \
+  --batch_size 64 \
+  --learning_rate 0.001 \
+  --d_model 256 \
+  --sundial_pred_len 96 \
+  --Beta 0.4 \
+  --fusion_layer_num 1 \
+  --adj_channel 6 \
+  --dropout 0.2 \
+  --inner_dropout 0.3 \
+  --top_k 1 \
+  --nodedim 16 \
+  --itr 1
+
+python -u run_rag.py \
+  --is_training 1 \
+  --root_path ./data/ \
+  --data_path ETTh2.csv \
+  --model_id ETTh2_96_336 \
+  --model $model_name \
+  --data ETTh2 \
+  --features M \
+  --seq_len 96 \
+  --pred_len 336 \
+  --e_layers 2 \
+  --enc_in 7 \
+  --dec_in 7 \
+  --c_out 7 \
+  --des 'Exp' \
+  --batch_size 64 \
+  --learning_rate 0.0006 \
+  --d_model 216 \
+  --sundial_pred_len 96 \
+  --Beta 0.4 \
+  --fusion_layer_num 1 \
+  --adj_channel 6 \
+  --dropout 0.1 \
+  --inner_dropout 0.3 \
+  --top_k 2 \
+  --nodedim 16 \
+  --itr 1
+
+python -u run_rag.py \
+  --is_training 1 \
+  --root_path ./data/ \
+  --data_path ETTh2.csv \
+  --model_id ETTh2_96_720 \
+  --model $model_name \
+  --data ETTh2 \
+  --features M \
+  --seq_len 96 \
+  --pred_len 720 \
+  --e_layers 2 \
+  --enc_in 7 \
+  --dec_in 7 \
+  --c_out 7 \
+  --des 'Exp' \
+  --batch_size 64 \
+  --learning_rate 0.001 \
+  --d_model 192 \
+  --sundial_pred_len 96 \
+  --Beta 0.4 \
+  --fusion_layer_num 1 \
+  --adj_channel 6 \
+  --dropout 0.1 \
+  --inner_dropout 0.1 \
+  --top_k 2 \
+  --nodedim 16 \
+  --itr 1
